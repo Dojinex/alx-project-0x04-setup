@@ -1,3 +1,5 @@
+// components/layouts/Header.tsx
+
 import Link from "next/link";
 import Button from "../common/Button";
 

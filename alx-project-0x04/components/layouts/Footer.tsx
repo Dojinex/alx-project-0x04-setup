@@ -1,3 +1,6 @@
+// components/layouts/Footer.tsx
+
+import Link from 'next/link';
 import { 
 FaFacebook, 
 FaTwitter,
@@ -19,19 +22,19 @@ const Footer: React.FC = () => {
           <h4 className="text-lg font-semibold mb-4">Useful Links</h4>
           <ul>
             <li className="mb-2">
-              <a href="/about" className="text-gray-400 hover:text-white transition duration-300">
+              <Link href="/about" className="text-gray-400 hover:text-white transition duration-300">
                 About Us
-              </a>
+              </Link>
             </li>
             <li className="mb-2">
-              <a href="/services" className="text-gray-400 hover:text-white transition duration-300">
+              <Link href="/services" className="text-gray-400 hover:text-white transition duration-300">
                 Services
-              </a>
+              </Link>
             </li>
             <li className="mb-2">
-              <a href="/contact" className="text-gray-400 hover:text-white transition duration-300">
+              <Link href="/contact" className="text-gray-400 hover:text-white transition duration-300">
                 Contact Us
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -39,15 +42,15 @@ const Footer: React.FC = () => {
         <div>
           <h4 className="text-lg font-semibold mb-4">Follow Us</h4>
           <div className="flex space-x-4">
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition duration-300">
+            <Link href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition duration-300">
               <FaFacebook size={24} />
-            </a>
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition duration-300">
+            </Link>
+            <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition duration-300">
               <FaTwitter size={24} />
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition duration-300">
+            </Link>
+            <Link href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition duration-300">
               <FaInstagram size={24} />
-            </a>
+            </Link>
           </div>
         </div>
       </div>
